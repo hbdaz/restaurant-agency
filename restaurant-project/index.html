@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>La Bella Restaurant</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- navbar -->
+  <nav class="navbar navbar-expand-md sticky-top main-nav">
+    <div class="container">
+      <a class="navbar-brand brand-name" href="#">La Bella</a>
+
+      <button class="navbar-toggler border-secondary" type="button"
+        data-bs-toggle="collapse" data-bs-target="#navLinks">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="navLinks">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#menu">Menu</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About Us</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- hero -->
+  <div class="hero-box" id="home">
+    <div class="hero-text">
+      <h1>Taste the Passion</h1>
+      <p>Authentic Italian cuisine in the heart of the city.</p>
+      <a href="#menu" class="btn gold-btn">Explore Our Menu</a>
+    </div>
+  </div>
+
+  <!-- menu section -->
+  <section id="menu" style="padding: 70px 0; background-color: #faf8f4;">
+    <div class="container text-center">
+      <h2 class="sec-title">Our Menu</h2>
+      <div class="underline"></div>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="card item-card h-100">
+            <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=600"
+                 class="card-img-top" alt="Pasta Carbonara">
+            <div class="card-body">
+              <h5 class="card-title">Pasta Carbonara</h5>
+              <p class="card-text">Creamy guanciale sauce, pecorino romano, fresh egg yolk.</p>
+              <span class="prix">$18</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card item-card h-100">
+            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600"
+                 class="card-img-top" alt="Margherita Pizza">
+            <div class="card-body">
+              <h5 class="card-title">Margherita Pizza</h5>
+              <p class="card-text">San Marzano tomato, buffalo mozzarella, fresh basil.</p>
+              <span class="prix">$16</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card item-card h-100">
+            <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600"
+                 class="card-img-top" alt="Tiramisu">
+            <div class="card-body">
+              <h5 class="card-title">Tiramisu</h5>
+              <p class="card-text">Classic ladyfinger dessert with mascarpone and espresso.</p>
+              <span class="prix">$9</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- about us -->
+  <section id="about" style="padding: 70px 0;">
+    <div class="container">
+      <h2 class="sec-title text-center">About Us</h2>
+      <div class="underline"></div>
+
+      <div class="row align-items-center gy-4">
+        <div class="col-md-6">
+          <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800"
+               alt="inside restaurant" class="resto-img">
+        </div>
+        <div class="col-md-6">
+          <h3 style="font-size: 1.7rem; font-weight: bold; margin-bottom: 15px;">
+            A Family Tradition Since 1987
+          </h3>
+          <p style="color: #555; line-height: 1.8;">
+            La Bella was born from a simple idea: bring the warmth of a Roman kitchen
+            to every table. Founded by the Rossi family, our restaurant has been serving
+            authentic Italian recipes passed down through three generations.
+          </p>
+          <p style="color: #555; line-height: 1.8; margin-top: 12px;">
+            Every dish is made with locally sourced ingredients and a respect for
+            tradition. Come as a guest, leave as family.
+          </p>
+          <a href="#menu" class="btn gold-btn mt-3">See Our Menu</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- contact -->
+  <section id="contact" class="contact-box">
+    <div class="container">
+      <h2 class="sec-title text-center" style="color: #f0ece4;">Contact Us</h2>
+      <div class="underline"></div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-7">
+          <form>
+            <div class="mb-3">
+              <label for="name" class="form-label field-label">Name</label>
+              <input type="text" id="name" class="form-control dark-input" placeholder="Your full name">
+            </div>
+            <div class="mb-3">
+              <label for="email" class="form-label field-label">Email</label>
+              <input type="email" id="email" class="form-control dark-input" placeholder="your@email.com">
+            </div>
+            <div class="mb-4">
+              <label for="message" class="form-label field-label">Message</label>
+              <textarea id="message" class="form-control dark-input" rows="5"
+                placeholder="Your message..."></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit" class="btn gold-btn px-5">Send Message</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- footer -->
+  <footer class="text-center site-footer">
+    <div class="container">
+      <div class="mb-2">
+        <a href="#"><i class="bi bi-facebook"></i></a>
+        <a href="#"><i class="bi bi-instagram"></i></a>
+        <a href="#"><i class="bi bi-twitter-x"></i></a>
+      </div>
+      <p class="mb-0">© 2024 La Bella Restaurant. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

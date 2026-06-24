@@ -1,0 +1,250 @@
+/* general */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    color: #2c3e50;
+  }
+  
+  /* navbar */
+  .top-nav {
+    background-color: #0d2137;
+    padding: 14px 0;
+  }
+  
+  .logo {
+    font-size: 1.55rem;
+    font-weight: 700;
+    color: #fff !important;
+  }
+  
+  .logo span {
+    color: #3ec9c0;
+  }
+  
+  .top-nav .nav-link {
+    color: rgba(255,255,255,0.8) !important;
+    margin-left: 8px;
+  }
+  
+  .top-nav .nav-link:hover {
+    color: #3ec9c0 !important;
+  }
+  
+  /* teal button */
+  .teal-btn {
+    background-color: #3ec9c0;
+    color: white;
+    border: none;
+    padding: 11px 28px;
+    font-weight: 600;
+    border-radius: 4px;
+  }
+  
+  .teal-btn:hover {
+    background-color: #2aada4;
+    color: white;
+  }
+  
+  /* hero */
+  .hero {
+    background: linear-gradient(rgba(10,30,55,0.60), rgba(10,30,55,0.60)),
+      url('https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?w=1600') center/cover no-repeat;
+    min-height: 92vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    padding: 40px 20px;
+  }
+  
+  .hero h1 {
+    font-size: 3.8rem;
+    font-weight: 800;
+    margin-bottom: 16px;
+  }
+  
+  .hero p {
+    font-size: 1.1rem;
+    opacity: 0.88;
+    margin-bottom: 20px;
+  }
+  
+  /* section titles */
+  .sec-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #0d2137;
+    margin-bottom: 8px;
+  }
+  
+  .line {
+    width: 50px;
+    height: 3px;
+    background: #3ec9c0;
+    margin: 0 auto 42px;
+    border-radius: 2px;
+  }
+  
+  /* destination cards */
+  .dest-card {
+    border: none;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.08);
+    transition: transform 0.2s;
+  }
+  
+  .dest-card:hover {
+    transform: translateY(-5px);
+  }
+  
+  .dest-card .card-img-top {
+    height: 200px;
+    object-fit: cover;
+  }
+  
+  .dest-card .card-title {
+    font-weight: 700;
+    color: #0d2137;
+  }
+  
+  .dest-card .card-text {
+    font-size: 0.88rem;
+    color: #666;
+  }
+  
+  .btn-outline-dest {
+    border: 2px solid #3ec9c0;
+    color: #3ec9c0;
+    font-size: 0.88rem;
+    font-weight: 600;
+    padding: 6px 16px;
+    border-radius: 4px;
+    background: transparent;
+  }
+  
+  .btn-outline-dest:hover {
+    background: #3ec9c0;
+    color: white;
+  }
+  
+  /* accordion */
+  .tour-item {
+    border: 1px solid #d8eaf0;
+    border-radius: 8px !important;
+    margin-bottom: 12px;
+    overflow: hidden;
+  }
+  
+  .tour-btn {
+    font-weight: 700;
+    color: #0d2137;
+    background-color: #fff;
+  }
+  
+  .tour-btn:not(.collapsed) {
+    background-color: #0d2137;
+    color: white;
+    box-shadow: none;
+  }
+  
+  .tour-btn:not(.collapsed)::after {
+    filter: invert(1);
+  }
+  
+  .tour-btn:focus {
+    box-shadow: none;
+  }
+  
+  .tour-price {
+    display: inline-block;
+    background: #3ec9c0;
+    color: white;
+    font-size: 0.82rem;
+    font-weight: bold;
+    padding: 3px 13px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+  }
+  
+  .view-link {
+    color: #3ec9c0;
+    font-weight: 600;
+    text-decoration: none;
+  }
+  
+  .view-link:hover {
+    color: #2aada4;
+  }
+  
+  /* contact */
+  .contact-dark {
+    padding: 75px 0;
+    background-color: #0d2137;
+  }
+  
+  .input-label {
+    color: #3ec9c0;
+    font-size: 0.82rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .dark-field {
+    background-color: #162e47;
+    border: 1px solid #274a6b;
+    color: #f0f6ff;
+    padding: 11px 13px;
+  }
+  
+  .dark-field:focus {
+    background-color: #162e47;
+    border-color: #3ec9c0;
+    color: #f0f6ff;
+    box-shadow: none;
+  }
+  
+  .dark-field::placeholder {
+    color: #4a6a8a;
+  }
+  
+  /* footer */
+  .page-footer {
+    background-color: #08161f;
+    color: #667;
+    padding: 28px 0;
+    font-size: 0.87rem;
+  }
+  
+  .page-footer a {
+    color: #667;
+    font-size: 1.25rem;
+    margin: 0 7px;
+    text-decoration: none;
+  }
+  
+  .page-footer a:hover {
+    color: #3ec9c0;
+  }
+  
+  /* responsive */
+  @media (max-width: 768px) {
+    .hero h1 {
+      font-size: 2.3rem;
+    }
+  
+    .dest-card .card-img-top {
+      height: 175px;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    .hero h1 {
+      font-size: 1.8rem;
+    }
+  
+    .sec-title {
+      font-size: 1.6rem;
+    }
+  }
